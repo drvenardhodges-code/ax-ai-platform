@@ -33,10 +33,10 @@ This creates `train.txt`, an optional `validation.txt`, and a `manifest.json` wi
 
 ## Run a tiny training experiment
 ```bash
-python -m ax_core.train --config config/model.yaml --data data/processed/train.txt --steps 100
+python -m ax_core.train --config config/model.yaml --data data/processed/train.txt --validation data/processed/validation.txt --steps 100
 ```
 
-The default configuration is a research prototype, not a production assistant. The training script saves checkpoints under `checkpoints/` (ignored by Git).
+The default configuration is a research prototype, not a production assistant. The script saves `checkpoints/ax-latest.pt` and, when validation data is available, the best observed checkpoint as `checkpoints/ax-best.pt`. Both are ignored by Git. Validation loss is estimated on random batches; use the separate evaluation command for a more stable evaluation run.\n\nContinue training from the latest checkpoint with:\n\n```bash\npython -m ax_core.train --config config/model.yaml --data data/processed/train.txt --validation data/processed/validation.txt --steps 100 --resume\n```\n\n`--steps` is the number of additional steps when resuming. The current resume implementation restores model weights but restarts the optimizer state.
 
 ## Evaluate a checkpoint
 If the preparation step created a validation file:
