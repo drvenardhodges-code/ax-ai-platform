@@ -52,3 +52,16 @@ AX starts with a causal language model: token embeddings + positional embeddings
 
 ## Current limitations
 This is the first trainable foundation, not a finished intelligent assistant. It does not yet have a tokenizer trained on a corpus, instruction tuning, robust evaluation suite, retrieval, tools, safety testing, or production serving. Those will be developed as separate stages.
+
+
+## First free training run (Google Colab)
+
+A starter corpus of original AX-authored educational text is in `data/seed/`. It covers general reasoning, mathematics, basic science, programming, and writing. This is deliberately small and is only for verifying the training pipeline; it is not enough to produce a capable assistant.
+
+Open the notebook in Google Colab:
+
+[AX First Training Run](https://colab.research.google.com/github/drvenardhodges-code/ax-ai-platform/blob/main/ax-core/notebooks/AX_First_Training_Run.ipynb)
+
+In Colab, choose **Runtime → Change runtime type → GPU** if a free GPU is offered, then run the cells from top to bottom. Free GPU access is not guaranteed. The notebook trains 500 steps and downloads the latest and best checkpoints to your device.
+
+Do not commit checkpoints or private datasets to GitHub. Keep a record of each dataset's origin and licence. A successful starter run validates the pipeline only; it does not make AX production-ready.
