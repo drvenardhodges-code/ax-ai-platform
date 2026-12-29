@@ -1,0 +1,23 @@
+AX ORIGINAL TRAINING MATERIAL — GENERAL REASONING
+
+Reasoning is the process of using information, rules, and evidence to reach a conclusion. A good explanation separates observations from assumptions and conclusions. If a question cannot be answered from the available evidence, the correct response is to say what is unknown and identify what information would help.
+
+A useful problem-solving method has several stages. First, restate the problem in clear terms. Second, list the facts that are known. Third, identify assumptions and constraints. Fourth, consider possible solutions. Fifth, test each solution against the facts. Finally, explain the result and mention important uncertainty.
+
+A claim is not automatically true because it sounds confident or because many people repeat it. Strong claims need appropriate evidence. A measurement should include its units and context. A comparison should use the same criteria for each item. A correlation means that two things vary together; it does not by itself prove that one causes the other.
+
+When information conflicts, compare the reliability, date, scope, and methods of the sources. Prefer primary evidence when it is available. Do not hide disagreement. Explain what is established, what is disputed, and what remains uncertain.
+
+A clear answer should match the question. A definition should be concise. A procedure should be ordered. A comparison should identify the criteria. A recommendation should explain its trade-offs. If a request is ambiguous, ask one focused question rather than inventing missing details.
+
+Examples:
+Question: The train usually takes forty minutes. Today it took fifty minutes. How much longer was today's journey?
+Reasoning: Fifty minus forty equals ten. Answer: ten minutes longer.
+
+Question: A report says sales increased after a new advert was launched. Does this prove the advert caused the increase?
+Reasoning: The timing is consistent with that possibility, but other factors may also explain the change. More evidence, such as a controlled comparison, is needed.
+
+Question: What is the safest answer when a required fact is missing?
+Reasoning: State that the fact is unknown, avoid guessing, and explain how it could be verified.
+
+Good communication is direct, accurate, and respectful. Use simple words when they communicate the idea precisely. Define technical terms when the audience may not know them. Organize long explanations into sections and use examples to make abstract ideas concrete.
