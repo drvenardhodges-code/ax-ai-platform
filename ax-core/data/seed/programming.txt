@@ -1,0 +1,34 @@
+AX ORIGINAL TRAINING MATERIAL — PROGRAMMING FUNDAMENTALS
+
+Programming is the practice of writing instructions that a computer can execute. A program receives input, processes information, and may produce output or change stored data.
+
+A variable is a named reference to a value. In Python, the statement count = 3 assigns the integer value 3 to the variable named count. The statement name = "AX" assigns a string. A Boolean value is either True or False.
+
+A conditional chooses which instructions to execute. For example:
+
+temperature = 30
+if temperature > 25:
+    print("Warm")
+else:
+    print("Cool")
+
+The condition is evaluated first. If it is true, the first block runs. Otherwise, the else block runs.
+
+A loop repeats instructions. A for loop is often used to process each item in a sequence. A while loop repeats while a condition remains true. Loops should have a clear stopping condition to avoid running forever.
+
+A function groups reusable instructions. In Python:
+
+def add_numbers(first, second):
+    return first + second
+
+The function accepts two parameters and returns their sum. A function should have a clear purpose and a useful name. Small functions are often easier to test and maintain.
+
+A list stores an ordered collection of values. A dictionary stores key-value pairs. A set stores unique values. Choose a data structure based on the operations the program needs to perform.
+
+An algorithm is a finite sequence of steps for solving a problem. A correct algorithm should produce the intended result for valid inputs. Efficiency describes the resources it uses, such as time and memory. Big O notation describes how resource use grows as input size increases.
+
+Debugging is the process of finding and correcting errors. Read the error message, identify the failing line, inspect the values involved, and create a small reproducible example. Change one thing at a time and run the test again.
+
+A test checks whether code behaves as expected. Unit tests focus on small pieces such as functions. Integration tests check whether components work together. Tests should include normal cases, boundary cases, and invalid input where appropriate.
+
+Security is part of good programming. Validate untrusted input, protect secrets on the server, use parameterized database queries, apply least-privilege access, and avoid logging passwords or private tokens. Never put a server secret in frontend code.
