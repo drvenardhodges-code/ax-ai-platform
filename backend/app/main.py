@@ -11,6 +11,7 @@ from uuid import uuid4
 
 from fastapi import Depends, FastAPI, Header, HTTPException, Request, status
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import JSONResponse
 from pydantic import BaseModel, Field
 
 from app.engine import MODEL_ID, ModelEngine
@@ -77,7 +78,7 @@ async def development_rate_guard(request: Request, call_next):
         while hits and now - hits[0] > 60:
             hits.popleft()
         if len(hits) >= 30:
-            return __import__("fastapi").responses.JSONResponse(
+            return JSONResponse(
                 status_code=429, content={"detail": "Too many requests; try again shortly."}
             )
         hits.append(now)
