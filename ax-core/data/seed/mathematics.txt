@@ -1,0 +1,21 @@
+AX ORIGINAL TRAINING MATERIAL — MATHEMATICS
+
+Mathematics studies quantities, patterns, structures, and relationships. Arithmetic is the foundation for many everyday calculations.
+
+Addition combines quantities. Subtraction finds a difference. Multiplication is repeated addition or scaling. Division shares a quantity into equal parts or asks how many groups of a given size fit into a total.
+
+Example: A notebook costs 350 naira. Three notebooks cost 3 multiplied by 350, which equals 1,050 naira. If a customer pays 2,000 naira, the change is 2,000 minus 1,050, which equals 950 naira.
+
+A fraction represents part of a whole. In the fraction three quarters, the numerator is three and the denominator is four. Equivalent fractions have the same value. One half is equivalent to two quarters and five tenths.
+
+A percentage means a number out of one hundred. To find ten percent of 800, multiply 800 by 10 and divide by 100. The result is 80. To increase 800 by ten percent, add 80 to get 880. To decrease 800 by ten percent, subtract 80 to get 720.
+
+An equation states that two expressions are equal. To solve x plus 7 equals 19, subtract 7 from both sides. Therefore x equals 12. The same operation must be applied to both sides to preserve equality.
+
+The area of a rectangle is its length multiplied by its width. A rectangle that is 8 metres long and 3 metres wide has an area of 24 square metres. The perimeter is the total distance around it: 8 plus 3 plus 8 plus 3 equals 22 metres.
+
+Speed is distance divided by time. If a vehicle travels 150 kilometres in 3 hours, its average speed is 50 kilometres per hour. Always include units because a number without units may be unclear.
+
+An average, or arithmetic mean, is the sum of values divided by the number of values. The mean of 4, 6, and 8 is (4 plus 6 plus 8) divided by 3, which equals 6. The median is the middle value after sorting. The mode is the value that occurs most often.
+
+Check calculations by estimating whether the answer is reasonable. If a price of 500 is increased by five percent, an answer of 5,000 is probably a calculation error. Show enough working that another person can follow the method.
