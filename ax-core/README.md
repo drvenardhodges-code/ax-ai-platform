@@ -23,17 +23,32 @@ pip install -e ".[dev]"
 ```
 
 ## Prepare data
-Put a plain-text training file at `data/train.txt`. Do not commit private, copyrighted, personal, or otherwise unauthorized data. A validation file at `data/validation.txt` is optional.
+Put source text files in a local folder such as `my-text-corpus/`. Use only material that you created, that is public domain, or whose licence explicitly permits model training.
+
+```bash
+python -m ax_core.data --source my-text-corpus --output data/processed
+```
+
+This creates `train.txt`, an optional `validation.txt`, and a `manifest.json` with basic counts. Dataset files are intentionally ignored by Git.
 
 ## Run a tiny training experiment
 ```bash
-python -m ax_core.train --config config/model.yaml --data data/train.txt --steps 100
+python -m ax_core.train --config config/model.yaml --data data/processed/train.txt --steps 100
 ```
 
 The default configuration is a research prototype, not a production assistant. The training script saves checkpoints under `checkpoints/` (ignored by Git).
+
+## Evaluate a checkpoint
+If the preparation step created a validation file:
+
+```bash
+python -m ax_core.evaluate --checkpoint checkpoints/ax-latest.pt --data data/processed/validation.txt
+```
+
+Validation loss and perplexity help track whether training is improving. They do not, by themselves, prove that a model is useful or safe.
 
 ## Model design
 AX starts with a causal language model: token embeddings + positional embeddings + stacked causal Transformer blocks + next-token prediction head. The configuration is the scaling interface; increasing model size also increases memory and compute requirements.
 
 ## Current limitations
-This is the first trainable foundation, not a finished intelligent assistant. It does not yet have a tokenizer trained on a corpus, instruction tuning, evaluation suite, retrieval, tools, safety testing, or production serving. Those will be developed as separate stages.
+This is the first trainable foundation, not a finished intelligent assistant. It does not yet have a tokenizer trained on a corpus, instruction tuning, robust evaluation suite, retrieval, tools, safety testing, or production serving. Those will be developed as separate stages.
