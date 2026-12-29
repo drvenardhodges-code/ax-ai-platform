@@ -58,9 +58,12 @@ def prepare_dataset(source: Path, output: Path, validation_fraction: float = 0.0
         else:
             train_docs.append(content)
 
-    # Keep at least one training document. A validation set is optional.
+    # Keep at least one training document and, when possible, one validation
+    # document so small curated corpora still produce a useful validation split.
     if not train_docs and validation_docs:
         train_docs.append(validation_docs.pop())
+    if validation_fraction and len(documents) >= 2 and not validation_docs:
+        validation_docs.append(train_docs.pop())
 
     output.mkdir(parents=True, exist_ok=True)
     train_text = "\n\n".join(train_docs) + "\n"
